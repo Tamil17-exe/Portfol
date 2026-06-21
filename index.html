@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tamil Arasan | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;900&family=Barlow+Condensed:wght@700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">TAMIL <span>ARASAN</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"    class="nav-link active">Home</a></li>
+      <li><a href="#about"   class="nav-link">About</a></li>
+      <li><a href="#skills"  class="nav-link">Skills</a></li>
+      <li><a href="#service" class="nav-link">Service</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home"    onclick="closeMenu()">Home</a>
+    <a href="#about"   onclick="closeMenu()">About</a>
+    <a href="#skills"  onclick="closeMenu()">Skills</a>
+    <a href="#service" onclick="closeMenu()">Service</a>
+    <a href="#experience" onclick="closeMenu()">Experience</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hire-badge">
+          <span class="badge-dot"></span> Available for hire
+        </div>
+        <h1 class="hero-heading">
+          HEY <span class="red">I'm</span><br>TAMIL ARASAN
+        </h1>
+        <p class="hero-sub">I'm a beginner web developer dedicated to creating clean and functional web experiences. I combine structured code with creative design.</p>
+        <div class="hero-btns">
+          <a href="#skills" class="btn-filled">View Work</a>
+          <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="home-image">
+        <div class="img-card">
+          <img src="pb.png" alt="Tamil Arasan" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="section-tag reveal">Who I am</div>
+    <h2 class="section-title reveal">About <span class="red">Me</span></h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <h3>Python Full-Stack Developer</h3>
+        <p>Hi, I'm <span class="red">Tamil Arasan</span> from Tamil Nadu, India. I'm currently studying <span class="red">Python Full Stack Development</span>, mastering both frontend and backend technologies.</p>
+        <p>I specialize in building complete web applications — from designing clean UIs with HTML, CSS & JavaScript to developing powerful backends with Python. My goal is to become a professional full stack developer and build products that make a real impact.</p>
+        
+        <div style="margin-top: 1.5rem;">
+          <a href="Tamil_Arasan_M_Resume.pdf" download class="btn-filled">
+            Download Resume <i class="fa-solid fa-download"></i>
+          </a>
+        </div>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-box">
+          <h3>1+</h3><p>Year Learning</p>
+        </div>
+        <div class="stat-box">
+          <h3>3+</h3><p>Projects Built</p>
+        </div>
+        <div class="stat-box">
+          <h3>5+</h3><p>Technologies</p>
+        </div>
+        <div class="stat-box">
+          <h3>100%</h3><p>Dedication</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <div class="section-tag reveal">What I know</div>
+      <h2 class="section-title reveal">My <span class="red">Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <i class="fa-brands fa-html5"></i>
+          <h4>HTML5</h4>
+          <div class="bar-wrap"><div class="bar" data-w="90"></div></div>
+          <span>90%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-css3-alt"></i>
+          <h4>CSS3</h4>
+          <div class="bar-wrap"><div class="bar" data-w="80"></div></div>
+          <span>80%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-js"></i>
+          <h4>JavaScript</h4>
+          <div class="bar-wrap"><div class="bar" data-w="60"></div></div>
+          <span>60%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-python"></i>
+          <h4>Python</h4>
+          <div class="bar-wrap"><div class="bar" data-w="70"></div></div>
+          <span>70%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-git-alt"></i>
+          <h4>Git</h4>
+          <div class="bar-wrap"><div class="bar" data-w="65"></div></div>
+          <span>65%</span>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-react"></i>
+          <h4>React</h4>
+          <div class="bar-wrap"><div class="bar" data-w="40"></div></div>
+          <span>40%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" class="section">
+    <div class="container">
+      <div class="section-tag reveal">What I offer</div>
+      <h2 class="section-title reveal">My <span class="red">Services</span></h2>
+      <div class="service-grid">
+        <div class="service-card reveal">
+          <div class="service-num">01</div>
+          <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+          <h4>Web Development</h4>
+          <p>Building responsive websites using HTML, CSS and JavaScript that work on all devices.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <div class="service-icon"><i class="fa-solid fa-paint-brush"></i></div>
+          <h4>UI Design</h4>
+          <p>Crafting clean, modern interfaces with a focus on user experience and visual appeal.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <div class="service-icon"><i class="fa-brands fa-python"></i></div>
+          <h4>Python Scripting</h4>
+          <p>Writing Python scripts for automation, data handling and small utility tools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE & CERTIFICATIONS -->
+<section id="experience" class="section alt">
+  <div class="container">
+    <div class="section-tag reveal">Experience & Certifications</div>
+    <h2 class="section-title reveal">My <span class="red">Journey</span></h2>
+    <div class="about-grid">
+
+      <!-- INTERNSHIP -->
+      <div class="about-text reveal">
+        <h3>Internship</h3>
+        <div class="service-card" style="margin-top:1rem;">
+          <div class="service-num">01</div>
+          <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h4>Web Development Intern</h4>
+          <p style="color:var(--red);font-weight:600;margin-bottom:0.5rem;">InAmigos Foundation (NGO) — June 2026</p>
+          <p>Audited NGO website and identified 14 issues including a critical malware/spam injection vulnerability.</p>
+          <p style="margin-top:0.5rem;">Delivered a fully improved mobile-responsive website with sticky donate button, WhatsApp float, and animated stats.</p>
+          <p style="margin-top:0.5rem;">Built an awareness webpage using HTML, CSS & JavaScript.</p>
+        </div>
+      </div>
+
+      <!-- CERTIFICATIONS -->
+      <div class="about-stats reveal" style="grid-template-columns:1fr;">
+        <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:1.6rem;font-weight:700;text-transform:uppercase;margin-bottom:1rem;">Certifications</h3>
+        <div class="stat-box" style="text-align:left;padding:1.2rem 1.5rem;">
+          <i class="fa-solid fa-certificate" style="color:var(--red);margin-bottom:0.5rem;display:block;"></i>
+          <h4 style="color:var(--text);font-size:0.9rem;font-weight:700;">Machine Learning</h4>
+          <p>Jan 2025</p>
+        </div>
+        <div class="stat-box" style="text-align:left;padding:1.2rem 1.5rem;">
+          <i class="fa-solid fa-certificate" style="color:var(--red);margin-bottom:0.5rem;display:block;"></i>
+          <h4 style="color:var(--text);font-size:0.9rem;font-weight:700;">PHP and MySQL</h4>
+          <p>Jan 2024 – Mar 2024</p>
+        </div>
+        <div class="stat-box" style="text-align:left;padding:1.2rem 1.5rem;">
+          <i class="fa-solid fa-certificate" style="color:var(--red);margin-bottom:0.5rem;display:block;"></i>
+          <h4 style="color:var(--text);font-size:0.9rem;font-weight:700;">Python Full Stack Development — QSpiders</h4>
+          <p>July 2025 – July 2026</p>
+        </div>
+        <div class="stat-box" style="text-align:left;padding:1.2rem 1.5rem;">
+          <i class="fa-solid fa-certificate" style="color:var(--red);margin-bottom:0.5rem;display:block;"></i>
+          <h4 style="color:var(--text);font-size:0.9rem;font-weight:700;">Employability Skills & Placement</h4>
+          <p>TNS India Foundation</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt">
+    <div class="container">
+      <div class="section-tag reveal">Get in touch</div>
+      <h2 class="section-title reveal">Contact <span class="red">Me</span></h2>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <p>Have a project in mind or just want to say hi? My inbox is always open!</p>
+          <div class="contact-items">
+            <div class="contact-item"><i class="fa-solid fa-envelope"></i><span>tamilasn17@gmail.com</span></div>
+            <div class="contact-item"><i class="fa-solid fa-map-marker-alt"></i><span>Tamil Nadu, India</span></div>
+            <div class="contact-item"><i class="fa-solid fa-globe"></i><span>Open to Remote Work</span></div>
+          </div>
+          <div class="socials">
+            <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <input  type="text"  placeholder="Your Name"    required />
+          <input  type="email" placeholder="Your Email"   required />
+          <input  type="text"  placeholder="Subject"      required />
+          <textarea            placeholder="Your Message" required rows="5"></textarea>
+          <button type="submit" class="btn-filled">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          <p class="success-msg" id="successMsg">✅ Message sent!</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 <span class="red">Tamil Arasan</span>. Built with HTML, CSS & JS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
